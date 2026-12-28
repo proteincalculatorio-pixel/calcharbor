@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Percentage Calculator — Free Online Calculator</title><meta name="description" content="Work out percent of a number, what percent one number is of another, and percentage increase or decrease. Free percentage calculator, three tools in one.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/percentage-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Percentage Calculator — Free Online Calculator"><meta property="og:description" content="Work out percent of a number, what percent one number is of another, and percentage increase or decrease. Free percentage calculator, three tools in one."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/percentage-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › Everyday › Percentage Calculator</div>
+<h1 class="page">Percentage Calculator</h1><p class="lede">The three percentage questions everyone actually asks, answered in one place: percent of a number, one number as a percent of another, and percent change.</p>
+<div class="tool"><label for="a">First number (A)</label><input id="a" type="number" value="25" step="any"><label for="b">Second number (B)</label><input id="b" type="number" value="200" step="any"><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>Percent of a number: A% of B = (A ÷ 100) × B. A as a percent of B = (A ÷ B) × 100. Percent change = ((B − A) ÷ |A|) × 100.</p><h2>Example</h2><p>25% of 200 is 50. 25 is 12.5% of 200. Going from 25 to 200 is a 700% increase.</p><h2>Frequently asked questions</h2><h3>How do I calculate a percentage discount?</h3><p>Multiply the price by the discount percent, then subtract. 25% off $200 saves $50, so you pay $150.</p><h3>What is percentage increase vs percentage points?</h3><p>A rise from 10% to 15% is 5 percentage points, but a 50% relative increase. They are not the same thing.</p><h3>How do I reverse a percentage?</h3><p>Divide by (1 + percent/100) to undo an increase. $150 after 25% off means the original was 150 ÷ 0.75 = $200.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let a=v('a'),b=v('b');if(b===0)return err('Second number cannot be zero.');
+  let change=(b-a)/Math.abs(a)*100;
+  show(`${a}% of ${b} = <b>${(a/100*b).toLocaleString(undefined,{maximumFractionDigits:2})}</b><br>${a} is <b>${(a/b*100).toFixed(2)}%</b> of ${b}<br>Change from ${a} to ${b}: <b>${change>=0?'+':''}${change.toFixed(2)}%</b>`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

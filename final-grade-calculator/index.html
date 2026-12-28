@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Final Grade Calculator — Free Online Calculator</title><meta name="description" content="Find out exactly what score you need on your final exam to get the grade you want. Free final grade calculator with current grade and exam weight.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/final-grade-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Final Grade Calculator — Free Online Calculator"><meta property="og:description" content="Find out exactly what score you need on your final exam to get the grade you want. Free final grade calculator with current grade and exam weight."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Final Grade Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/final-grade-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › School › Final Grade Calculator</div>
+<h1 class="page">Final Grade Calculator</h1><p class="lede">Stop guessing before the exam. Enter your current grade, the grade you want, and how much the final counts — get the exact score you need.</p>
+<div class="tool"><label for="current">Current grade (%)</label><input id="current" type="number" value="84" step="any"><label for="desired">Grade you want (%)</label><input id="desired" type="number" value="90" step="any"><label for="weight">Final exam weight (% of total grade)</label><input id="weight" type="number" value="25" step="any"><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>Needed final score = (desired grade − current grade × (1 − final weight)) ÷ final weight.</p><h2>Example</h2><p>With an 84% current grade, a 90% target, and a final worth 25%, you need (90 − 84×0.75) ÷ 0.25 = 108% — out of reach, so 88.5% overall is the realistic ceiling with a perfect final.</p><h2>Frequently asked questions</h2><h3>What if the needed score is over 100%?</h3><p>The target grade cannot be reached. Work out the best grade still possible and focus on securing that.</p><h3>Where do I find the final exam weight?</h3><p>Your syllabus or grade portal lists it, often 15–40% of the total grade.</p><h3>Does this work with letter grades?</h3><p>Convert letters to percent ranges first — for example, an A usually starts at 90% or 93% depending on your school.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let c=v('current'),d=v('desired'),w=v('weight')/100;if(w<=0||w>1)return err('Enter the final exam weight, like 25.');
+  let need=(d-c*(1-w))/w;
+  let msg=need<=0?'You have already secured your target grade — even a 0 on the final keeps it.':need>100?'That target is out of reach even with a perfect final. Aim for the highest grade still possible and check if extra credit exists.':`You need at least <b>${need.toFixed(1)}%</b> on the final exam.`;
+  show(msg+`<br>Your current grade contributes ${(c*(1-w)).toFixed(1)} points of the ${d}% target.`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

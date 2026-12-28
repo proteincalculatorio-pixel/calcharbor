@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Days Between Dates Calculator — Free Online Calculator</title><meta name="description" content="Count the exact days, weeks and business days between two dates. Free date difference calculator for deadlines, trips and countdowns.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/days-between-dates-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Days Between Dates Calculator — Free Online Calculator"><meta property="og:description" content="Count the exact days, weeks and business days between two dates. Free date difference calculator for deadlines, trips and countdowns."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Days Between Dates Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/days-between-dates-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › Everyday › Days Between Dates Calculator</div>
+<h1 class="page">Days Between Dates Calculator</h1><p class="lede">How many days until the deadline, the trip, or the big day? Count exact days, weeks, and business days between any two dates.</p>
+<div class="tool"><label for="start">Start date</label><input id="start" type="date" value="2026-12-28"><label for="end">End date</label><input id="end" type="date" value="2027-01-31"><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>The calculator subtracts the two calendar dates, then counts weekdays separately for the business-day figure. Holidays are not excluded.</p><h2>Example</h2><p>From 28 December 2026 to 31 January 2027 is 34 days — 4.9 weeks, with 24 business days.</p><h2>Frequently asked questions</h2><h3>Are both the start and end dates counted?</h3><p>This counts the difference, so tomorrow is 1 day away. Add 1 if you need an inclusive count, like hotel nights versus days.</p><h3>Do business days exclude holidays?</h3><p>No, only Saturdays and Sundays. Subtract public holidays manually for work deadlines.</p><h3>Can I count backwards?</h3><p>Yes. If the end date is earlier, the result is shown as a positive number of days with a note.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let s=new Date(document.getElementById('start').value),e=new Date(document.getElementById('end').value);
+  if(isNaN(s)||isNaN(e))return err('Pick both dates.');
+  let days=Math.round((e-s)/86400000);let biz=0;let cur=new Date(Math.min(s,e)),last=new Date(Math.max(s,e));
+  while(cur<last){cur.setDate(cur.getDate()+1);let d=cur.getDay();if(d>0&&d<6)biz++;}
+  show(`Difference: <b>${Math.abs(days).toLocaleString()} days</b>${days<0?' (end date is earlier)':''}<br>That is <b>${(Math.abs(days)/7).toFixed(1)} weeks</b> · about <b>${(Math.abs(days)/30.44).toFixed(1)} months</b><br>Business days (Mon–Fri): <b>${biz.toLocaleString()}</b>`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

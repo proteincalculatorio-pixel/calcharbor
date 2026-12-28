@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salary to Hourly Calculator — Free Online Calculator</title><meta name="description" content="Convert any annual salary to an hourly wage, weekly, biweekly and monthly pay. Free salary to hourly calculator with custom hours per week.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/salary-to-hourly-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Salary to Hourly Calculator — Free Online Calculator"><meta property="og:description" content="Convert any annual salary to an hourly wage, weekly, biweekly and monthly pay. Free salary to hourly calculator with custom hours per week."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Salary to Hourly Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/salary-to-hourly-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › Finance › Salary to Hourly Calculator</div>
+<h1 class="page">Salary to Hourly Calculator</h1><p class="lede">Turn an annual salary into an hourly rate so you can compare a salaried job offer with hourly work, fairly and in seconds.</p>
+<div class="tool"><label for="salary">Annual salary ($)</label><input id="salary" type="number" value="65000" step="any"><label for="hours">Hours worked per week</label><input id="hours" type="number" value="40" step="any"><label for="weeks">Weeks worked per year</label><input id="weeks" type="number" value="52" step="any"><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>Hourly rate = annual salary ÷ (hours per week × weeks per year). A standard full-time year is 40 hours × 52 weeks = 2,080 hours.</p><h2>Example</h2><p>A $65,000 salary at 40 hours a week for 52 weeks equals $31.25 per hour, $1,250 per week, and about $5,417 per month before tax.</p><h2>Frequently asked questions</h2><h3>How many work hours are in a year?</h3><p>2,080 hours for a standard 40-hour week across 52 weeks. With 2 weeks of unpaid time off, use 50 weeks instead.</p><h3>Does this include overtime?</h3><p>No — it is your straight-time equivalent. Salaried exempt roles usually do not pay overtime, which is exactly why this comparison matters.</p><h3>Is this before or after tax?</h3><p>Before tax (gross). Your take-home pay will be lower after federal, state, and payroll taxes.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a><a class="card" href="/calcharbor/percentage-calculator/"><div class="cat">Everyday</div><h3>Percentage Calculator</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let s=v('salary'),h=v('hours'),w=v('weeks');if(s<=0||h<=0||w<=0)return err('Fill in all three fields.');
+  show(`Hourly rate: <b>${money(s/(h*w))} / hour</b><br>Weekly pay: <b>${money(s/w)}</b><br>Biweekly pay: <b>${money(s/w*2)}</b><br>Monthly pay: <b>${money(s/12)}</b>`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

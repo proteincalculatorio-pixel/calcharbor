@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exact Age Calculator — Free Online Calculator</title><meta name="description" content="Calculate your exact age in years, months and days from your date of birth, plus total days lived and days until your next birthday.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/age-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Exact Age Calculator — Free Online Calculator"><meta property="og:description" content="Calculate your exact age in years, months and days from your date of birth, plus total days lived and days until your next birthday."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Exact Age Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/age-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › Everyday › Exact Age Calculator</div>
+<h1 class="page">Exact Age Calculator</h1><p class="lede">Your exact age, down to the day — plus how many days you have lived and how long until your next birthday.</p>
+<div class="tool"><label for="dob">Date of birth</label><input id="dob" type="date" value="2000-06-15"><label for="on">Age on date</label><input id="on" type="date" value=""><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>Age is counted in completed years, then completed months, then remaining days — the same way birthdays work on a calendar.</p><h2>Example</h2><p>Born 15 June 2000, on 15 June 2026 you are exactly 26 years, 0 months, 0 days old — 9,497 days lived.</p><h2>Frequently asked questions</h2><h3>How is exact age calculated?</h3><p>Count full years first, then full months since your last birthday, then the leftover days.</p><h3>Why do some calculators differ by a day?</h3><p>Time zones and leap years. This calculator uses calendar dates only, so it matches how birthdays are celebrated.</p><h3>Can I calculate age on a past or future date?</h3><p>Yes — set the second date to any day, for example a school enrollment cutoff or a retirement date.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let dob=new Date(document.getElementById('dob').value);let onVal=document.getElementById('on').value;let on=onVal?new Date(onVal):new Date();
+  if(isNaN(dob))return err('Pick your date of birth.');if(on<dob)return err('The second date is before the date of birth.');
+  let y=on.getFullYear()-dob.getFullYear(),m=on.getMonth()-dob.getMonth(),d=on.getDate()-dob.getDate();
+  if(d<0){m--;d+=new Date(on.getFullYear(),on.getMonth(),0).getDate();}if(m<0){y--;m+=12;}
+  let totalDays=Math.floor((on-dob)/86400000);
+  let next=new Date(on.getFullYear(),dob.getMonth(),dob.getDate());if(next<=on)next=new Date(on.getFullYear()+1,dob.getMonth(),dob.getDate());
+  let until=Math.ceil((next-on)/86400000);
+  show(`Exact age: <b>${y} years, ${m} months, ${d} days</b><br>Total days lived: <b>${totalDays.toLocaleString()}</b><br>Next birthday in: <b>${until} days</b>`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

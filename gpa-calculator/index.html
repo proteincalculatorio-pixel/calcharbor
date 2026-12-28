@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPA Calculator — Free Online Calculator</title><meta name="description" content="Calculate your college or high school GPA from course grades and credits. Free GPA calculator using the standard 4.0 scale, weighted by credit hours.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/gpa-calculator/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="GPA Calculator — Free Online Calculator"><meta property="og:description" content="Calculate your college or high school GPA from course grades and credits. Free GPA calculator using the standard 4.0 scale, weighted by credit hours."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GPA Calculator", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/gpa-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › School › GPA Calculator</div>
+<h1 class="page">GPA Calculator</h1><p class="lede">Enter each course on its own line as credits and a letter grade — for example “3 A” — and get your credit-weighted GPA on the 4.0 scale.</p>
+<div class="tool"><label for="courses">Courses — one per line: credits grade (e.g. 3 A, 4 B+)</label><textarea id="courses" rows="6">3 A
+4 B+
+3 A-
+2 B
+3 C+</textarea><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>GPA = total quality points ÷ total credits, where quality points for a course = credits × grade points (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0).</p><h2>Example</h2><p>Courses 3 A, 4 B+, 3 A−, 2 B, 3 C+ give 49.2 quality points over 15 credits — a GPA of 3.28.</p><h2>Frequently asked questions</h2><h3>What is a good GPA?</h3><p>3.0 (a B average) is solid; 3.5 and above is strong for most graduate programs and honors lists.</p><h3>How are plus and minus grades counted?</h3><p>On the common scale A− = 3.7, B+ = 3.3, B− = 2.7, and so on. Some schools use slightly different values.</p><h3>Does a repeated course replace the old grade?</h3><p>Policies vary by school. Check your registrar's rule before relying on a replacement.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/tip-calculator-split-bill/"><div class="cat">Everyday</div><h3>Tip Calculator & Split Bill</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){const pts={'A+':4,'A':4,'A-':3.7,'B+':3.3,'B':3,'B-':2.7,'C+':2.3,'C':2,'C-':1.7,'D+':1.3,'D':1,'D-':0.7,'F':0};
+  let lines=document.getElementById('courses').value.trim().split(/\n+/),tc=0,tp=0,bad=[];
+  for(let line of lines){let p=line.trim().split(/[\s,]+/);let c=parseFloat(p[0]),g=(p[1]||'').toUpperCase();
+  if(isNaN(c)||!(g in pts)){bad.push(line);continue;}tc+=c;tp+=c*pts[g];}
+  if(tc===0)return err('Enter courses like: 3 A');
+  show(`Your GPA: <b>${(tp/tc).toFixed(2)}</b> on a 4.0 scale<br>Total credits: <b>${tc}</b> · Quality points: <b>${tp.toFixed(1)}</b>${bad.length?'<br>Skipped lines: '+bad.join(', '):''}`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>

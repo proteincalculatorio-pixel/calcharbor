@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tip Calculator &amp; Split Bill — Free Online Calculator</title><meta name="description" content="Calculate the tip, total bill and exact amount per person in one tap. Free tip calculator for restaurants with 15, 18 and 20 percent options.">
+<link rel="canonical" href="https://proteincalculatorio-pixel.github.io/calcharbor/tip-calculator-split-bill/"><link rel="stylesheet" href="/calcharbor/style.css">
+<meta property="og:title" content="Tip Calculator &amp; Split Bill — Free Online Calculator"><meta property="og:description" content="Calculate the tip, total bill and exact amount per person in one tap. Free tip calculator for restaurants with 15, 18 and 20 percent options."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tip Calculator & Split Bill", "url": "https://proteincalculatorio-pixel.github.io/calcharbor/tip-calculator-split-bill/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header><a class="logo" href="/calcharbor/">Calc<span>Harbor</span></a><nav><a href="/calcharbor/">All Tools</a><a href="/calcharbor/about/">About</a><a href="/calcharbor/privacy/">Privacy</a></nav></header>
+
+<div class="wrap"><div class="crumb"><a href="/calcharbor/">Home</a> › Everyday › Tip Calculator & Split Bill</div>
+<h1 class="page">Tip Calculator & Split Bill</h1><p class="lede">No more awkward math at the table. Enter the bill, pick a tip percentage, and split the total fairly between everyone.</p>
+<div class="tool"><label for="bill">Bill amount ($)</label><input id="bill" type="number" value="86.40" step="any"><label for="tip">Tip (%)</label><input id="tip" type="number" value="18" step="any"><label for="people">Number of people</label><input id="people" type="number" value="4" step="any"><button onclick="calc()">Calculate</button><div class="result" id="result" aria-live="polite"></div></div>
+<div class="prose"><h2>How it works</h2><p>Tip = bill × tip percentage. Total = bill + tip. Per person = total ÷ number of people.</p><h2>Example</h2><p>An $86.40 bill with an 18% tip is $15.55 in tip and $101.95 total — $25.49 each for four people.</p><h2>Frequently asked questions</h2><h3>How much should I tip at a restaurant in the US?</h3><p>15–20% of the pre-tax bill is standard for table service; 20% is common for good service.</p><h3>Should I tip on the amount before or after tax?</h3><p>Most people tip on the pre-tax subtotal, though tipping on the total is also common and a little more generous.</p><h3>What about takeout and delivery?</h3><p>10–15% for delivery is typical; a small tip for takeout is appreciated but optional.</p></div>
+<h2 class="sec">Related tools</h2><div class="grid"><a class="card" href="/calcharbor/debt-to-income-ratio-calculator/"><div class="cat">Finance</div><h3>Debt-to-Income Ratio Calculator</h3></a><a class="card" href="/calcharbor/50-30-20-budget-calculator/"><div class="cat">Finance</div><h3>50/30/20 Budget Calculator</h3></a><a class="card" href="/calcharbor/salary-to-hourly-calculator/"><div class="cat">Finance</div><h3>Salary to Hourly Calculator</h3></a><a class="card" href="/calcharbor/mortgage-payoff-calculator/"><div class="cat">Finance</div><h3>Mortgage Payoff Calculator (Extra Payments)</h3></a><a class="card" href="/calcharbor/compound-interest-calculator/"><div class="cat">Finance</div><h3>Compound Interest Calculator</h3></a><a class="card" href="/calcharbor/percentage-calculator/"><div class="cat">Everyday</div><h3>Percentage Calculator</h3></a></div></div>
+<script>
+function v(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function show(h){let r=document.getElementById('result');r.innerHTML=h;r.style.display='block';}
+function err(m){show('<b>'+m+'</b>');}
+function calc(){let b=v('bill'),t=v('tip'),n=Math.max(1,Math.round(v('people')));if(b<=0)return err('Enter the bill amount.');
+  let tip=b*t/100,total=b+tip;show(`Tip: <b>${money(tip)}</b><br>Total bill: <b>${money(total)}</b><br>Each person pays: <b>${money(total/n)}</b> (${n} people)`);}
+document.addEventListener('DOMContentLoaded',function(){try{calc();}catch(e){}});
+</script>
+
+<footer><p><a href="/calcharbor/">Home</a>·<a href="/calcharbor/about/">About</a>·<a href="/calcharbor/privacy/">Privacy Policy</a>·<a href="https://proteincalculator.io/">Protein Calculator</a></p>
+<p>Free tools that run entirely in your browser. No sign-up, no uploads. Results are estimates, not financial or medical advice.</p>
+<p>© 2026 CalcHarbor</p></footer></body></html>
